@@ -1,8 +1,7 @@
 {
   "name": "opencode-code-changes-accordion",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "description": "OpenCode Desktop GUI plugin that shows each assistant turn's code changes as collapsible diff accordions",
-  "type": "module",
   "license": "MIT",
   "keywords": [
     "opencode",
@@ -18,6 +17,18 @@
     "README.md",
     "LICENSE"
   ],
+  "scripts": {
+    "test": "node --test",
+    "check": "node --check gui/init.js && node --check gui/logic.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/rLukoyanov/opencode-code-changes-accordion.git"
+  },
+  "homepage": "https://github.com/rLukoyanov/opencode-code-changes-accordion#readme",
+  "bugs": {
+    "url": "https://github.com/rLukoyanov/opencode-code-changes-accordion/issues"
+  },
   "dependencies": {
     "@opencode/plugin": "latest"
   }
