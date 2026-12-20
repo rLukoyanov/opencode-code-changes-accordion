@@ -12,6 +12,7 @@ OpenCode Desktop GUI plugin that shows each assistant turn's code changes as col
 
 - One accordion per changed file with `+added −deleted` and inline diff.
 - Line numbers, colored add/remove rows, and **Expand all / Collapse all**.
+- **Open** button on every file to open it in an OpenCode editor tab.
 - Uses the turn diff API in git repositories; falls back to `edit`/`write` tool patches elsewhere.
 - Safe text-based diff renderer (no native `ui.diffView`).
 

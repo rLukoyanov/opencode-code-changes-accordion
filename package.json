@@ -1,6 +1,6 @@
 {
   "name": "opencode-code-changes-accordion",
-  "version": "0.3.0",
+  "version": "0.4.0",
   "description": "OpenCode Desktop GUI plugin that shows each assistant turn's code changes as collapsible diff accordions",
   "license": "MIT",
   "keywords": [
